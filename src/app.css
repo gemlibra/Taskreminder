@@ -1,0 +1,193 @@
+/* General Page Styling */
+body {
+  background-color: #f4f8fb;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Light blue theme surface */
+.bg-lightblue {
+  background-color: #add8e6 !important;
+}
+
+/* Calendar Grid Styling */
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 6px;
+  text-align: center;
+}
+
+.calendar-day-header {
+  font-weight: 700;
+  font-size: 0.85rem;
+  color: #0d6efd;
+  padding: 6px 0;
+}
+
+.calendar-cell {
+  padding: 10px 4px;
+  border: 1px solid #dee2e6;
+  border-radius: 8px;
+  background-color: #ffffff;
+  color: #212529;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-weight: 500;
+  position: relative;
+}
+
+.calendar-cell:hover {
+  background-color: #e7f1ff;
+  border-color: #0d6efd;
+}
+
+.calendar-cell.active-today {
+  background-color: #0d6efd;
+  color: #ffffff;
+  font-weight: 700;
+  border-color: #0a58ca;
+}
+
+.calendar-cell.selected-date {
+  border: 2px solid #0d6efd;
+  background-color: #cfe2ff;
+  color: #084298;
+  font-weight: 700;
+}
+
+.task-dot {
+  width: 6px;
+  height: 6px;
+  background-color: #dc3545;
+  border-radius: 50%;
+  margin: 3px auto 0;
+}
+
+/* Scrollable Search Output Container */
+.scrollable-output {
+  max-height: 220px;
+  overflow-y: auto;
+  background-color: #ffffff;
+  color: #212529;
+}
+
+/* Clear (X) Button inside Textarea Wrapper */
+.textarea-wrapper {
+  position: relative;
+}
+
+.clear-x-btn {
+  position: absolute;
+  top: 8px;
+  right: 12px;
+  background: transparent;
+  border: none;
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #6c757d;
+  cursor: pointer;
+  z-index: 5;
+}
+
+.clear-x-btn:hover {
+  color: #dc3545;
+}
+
+/* =========================================================
+   RESPONSIVE MEDIA QUERIES
+   ========================================================= */
+
+/* Tablets & Small Laptops (<= 768px) */
+@media screen and (max-width: 768px) {
+  .container {
+    padding: 1rem !important;
+    margin-top: 1rem !important;
+    margin-bottom: 1rem !important;
+    border-radius: 12px !important;
+  }
+
+  h1 {
+    font-size: 1.65rem !important;
+  }
+
+  .calendar-grid {
+    gap: 4px;
+  }
+
+  .calendar-day-header {
+    font-size: 0.75rem;
+    padding: 4px 0;
+  }
+
+  .calendar-cell {
+    padding: 8px 2px;
+    font-size: 0.9rem;
+    border-radius: 6px;
+  }
+
+  .scrollable-output {
+    max-height: 180px;
+  }
+}
+
+/* Mobile Phones (<= 576px) */
+@media screen and (max-width: 576px) {
+  body {
+    font-size: 0.95rem;
+  }
+
+  .container {
+    padding: 0.75rem !important;
+    margin: 0.5rem auto !important;
+    border-radius: 10px !important;
+  }
+
+  h1 {
+    font-size: 1.35rem !important;
+  }
+
+  .card-body {
+    padding: 0.85rem !important;
+  }
+
+  .calendar-grid {
+    gap: 3px;
+  }
+
+  .calendar-day-header {
+    font-size: 0.68rem;
+  }
+
+  .calendar-cell {
+    padding: 6px 1px;
+    font-size: 0.8rem;
+    border-radius: 5px;
+  }
+
+  .task-dot {
+    width: 5px;
+    height: 5px;
+    margin-top: 2px;
+  }
+
+  .textarea-wrapper textarea {
+    font-size: 0.9rem;
+  }
+
+  .clear-x-btn {
+    top: 6px;
+    right: 8px;
+    font-size: 1rem;
+  }
+
+  /* Stack or expand action buttons cleanly on small screens */
+  .btn {
+    font-size: 0.85rem;
+    padding: 0.45rem 0.75rem !important;
+  }
+
+  .scrollable-output {
+    max-height: 160px;
+    font-size: 0.85rem;
+  }
+}
